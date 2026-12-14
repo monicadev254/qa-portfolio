@@ -17,10 +17,10 @@ Scope of the project includes:
 - cross browser testing
 
 ## Tools
-Web browsers(Chrome,Edge)
-Jira
-Microsoft Excel
-GitHub
+- Web browsers(Chrome,Edge)
+- Jira
+- Microsoft Excel
+- GitHub
 
 
 
