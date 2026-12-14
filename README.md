@@ -21,8 +21,3 @@ Scope of the project includes:
 - Jira
 - Microsoft Excel
 - GitHub
-
-
-
-- 
-- 
